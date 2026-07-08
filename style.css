@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "montserrat", sans-serif;
+  background-size: cover;
+  background-color: black;
+  background-position: top center;
+  padding: 35px;
+}
+
+.app-wrap {
+  /* width: 35%; */
+  width: 75vw;
+  /* height: 250px; */
+  height: auto;
+  margin: auto;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  min-height: 85vh;
+  background-color: rgba(38, 116, 205, 0.942);
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 15px 15px;
+}
+
+header input {
+  width: 100%;
+  max-width: 285px;
+  height: 60px;
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  background-color: rgb(53, 108, 150);
+  border-radius: 3px;
+  border-bottom-left-radius: 15px;
+  border-top-right-radius: 15px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 280;
+  box-shadow: rgb(255, 255, 255) 5px 4px 12px;
+  transition: 0.2s ease-out;
+}
+
+header input:focus {
+  background-color: rgb(51, 59, 66);
+  box-shadow: rgb(249, 247, 247) 5px 4px 12px;
+}
+
+header input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+main {
+  flex: 1 1 100%;
+  padding: 25px 25px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.location .city {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.location .date {
+  color: #fff;
+  font-size: 16px;
+}
+
+.current .temp {
+  color: #fff;
+  font-size: 70px;
+  font-weight: 800;
+  margin: 10px 0px;
+  text-shadow: 2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.current .temp span sup{
+  font-weight: 400;
+  font-size: 25px;
+}
+
+.current .weather {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: italic;
+  margin-bottom: 5px;
+  text-shadow: 0px 3px rgba(0, 0, 0, 0.4);
+}
+
+.current .weather-icon img{
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+    border-radius: 10%;
+}
+
+.current .description {
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.current .hi-low {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 500;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.6);
+}
+
+
+.heading-txt {
+  /* color: #fff; */
+  /* color: #1965c9; */
+  font-family: Verdana,Geneva,Tahoma,sans-serif;
+  font-size: 1.8em;
+  font-weight: 700;
+  margin: 30px 0px 0px auto;
+  /* min-height: 400px; */
+  text-align: center;
+  /* text-shadow: 2px 2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff, -2px -2px 0 #fff, 2px 0 0 #fff, 0 2px 0 #fff, -2px 0 0 #fff, 0 -2px 0 #fff; */
+  text-shadow: 2px 2px 4px #fff;
+  /* width: 400px; */
+}
